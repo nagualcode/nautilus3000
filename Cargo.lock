@@ -2254,7 +2254,6 @@ checksum = "20675572f6f24e9e76ef639bc5552774ed45f1c30e2951e1e99c59888861c539"
 [[package]]
 name = "raw-window-metal"
 version = "1.1.0"
-source = "git+https://github.com/nagualcode/secondbrass?rev=f8580ccdbcdfceae7241393e5ac47c509ff11046#f8580ccdbcdfceae7241393e5ac47c509ff11046"
 dependencies = [
  "objc2",
  "objc2-core-foundation",
